@@ -127,7 +127,7 @@ When a body moves into the space, it blocks some paths and creates new ones. The
 
 ![Illustration of a person crossing one beam](../media/diagrams/how-it-works.png)
 
-*Illustration. The bars and the meter are drawn to explain the idea and are not recorded data. [Watch the animated version](../media/video/how-it-works.mp4).*
+*Illustration. The bars and the meter are drawn to explain the idea and are not recorded data. [Watch the animated version](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/how-it-works.mp4).*
 
 Ordinary signal strength gives one number per frame. CSI gives 52, so it can show a change even when the total strength stays the same.
 
@@ -237,8 +237,8 @@ stateDiagram-v2
 
 | Clip | What it shows |
 | :--- | :--- |
-| [Lights off, 9.8 s](../media/video/live-test-dark.mp4) | Two detections, and the screen clears after each one |
-| [Lights on, 11 s](../media/video/live-test-light.mp4) | The alert stays on for most of the clip while a hand and the person filming are close by |
+| [Lights off, 9.8 s](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/live-test-dark.mp4) | Two detections, and the screen clears after each one |
+| [Lights on, 11 s](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/live-test-light.mp4) | The alert stays on for most of the clip while a hand and the person filming are close by |
 
 The timeline in each video follows the remote's own screen, frame by frame.
 

@@ -8,7 +8,7 @@
 
 *Live test at real speed, with the room lights off.*
 
-**Watch:** [full project film](media/video/project-film.mp4) · [test in the dark](media/video/live-test-dark.mp4) · [test with lights on](media/video/live-test-light.mp4) · [how it works](media/video/how-it-works.mp4)
+**Watch:** [full project film](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/project-film.mp4) · [test in the dark](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/live-test-dark.mp4) · [test with lights on](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/live-test-light.mp4) · [how it works](https://dhanujelam.github.io/wifi-csi-perimeter-radar/media/video/how-it-works.mp4)
 
 **Read:** [the full report](docs/REPORT.md), with components, wiring, signal processing, results and limits
 
